@@ -1,0 +1,38 @@
+# Native build outputs
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+*.so
+*.pdb
+*.ilk
+*.elf
+*.hex
+*.bin
+/Raspberry/robot
+/build/
+/out/
+/Debug/
+/Release/
+.vs/
+.vscode/
+.idea/
+
+# Runtime data
+blackbox/
+*.log
+*.part
+scan-*.avi
+mark-*.jpg
+
+# External model weights (manage separately)
+*.onnx
+*.pt
+
+# Local system and secret files
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
