@@ -70,8 +70,8 @@ flowchart LR
 - Raspberry Pi running Raspberry Pi OS
 - Arduino Uno (ATmega328P), motor driver shield and two track motors
 - Raspberry Pi Camera Module with IMX219 sensor (CSI)
-- HC-SR04 ultrasonic rangefinder
-- Operator computer running Windows and a shared local Wi-Fi network
+- HC-SR04 ultrasonic rangefinder.
+- Operator computer running Windows and a shared local Wi-Fi network.
 
 ### Communication
 
