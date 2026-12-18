@@ -243,7 +243,7 @@ The flight log records state transitions, connection events, distance and motor 
 - Timed reverse replay is affected by wheel slip, speed variations and obstacles.
 - The v7 survey uses fixed motion durations; the nominal 360° angle is not measured by an encoder or IMU.
 - The project has no documented benchmark for detection accuracy, inference latency or return-position error.
-- The HC-SR04 reports valid distances or a no-echo condition; range data alone is not a map or safety-rated protective system.
+- The HC-SR04. reports valid distances or a no-echo condition; range data alone is not a map or safety-rated protective system.
 - Confirm all hardware functions on the actual robot before use. The project is an educational prototype.
 
 ## Project context
