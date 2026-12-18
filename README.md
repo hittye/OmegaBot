@@ -1,6 +1,6 @@
 <div align="center">
 
-# OmegaBot
+# OmegaBot/RemoteControll
 
 **Teleoperation, live video and route replay for a tracked robot**
 
