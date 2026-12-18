@@ -250,3 +250,7 @@ The flight log records state transitions, connection events, distance and motor 
 
 Developed as a robotics engineering project at Peter the Great St. Petersburg Polytechnic University (SPbPU), within the Mechatronics and Robotics programme.
 
+## License
+
+OmegaBot is distributed under the [BSD 3-Clause License](LICENSE).
+
